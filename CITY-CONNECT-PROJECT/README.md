@@ -129,12 +129,9 @@ city-connect/
 - Advanced analytics dashboard
 
 ## 📧 Contact
-- **Project Lead**: Khushi Tyagi
-- **GitHub**: [KHUSHITYAGII](https://github.com/KHUSHITYAGII)
+- **Project Lead**: Tushar Saini
+- **GitHub**:(https://github.com/tushar-saini31/CITY-CONNECT-PROJECT/edit/main/CITY-CONNECT-PROJECT/README.md)
 
-## 📄 License
-Distributed under the MIT License. 
-See `LICENSE` for more information.
 
 ## 🙏 Acknowledgements
 - Special thanks to all contributors
